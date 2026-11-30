@@ -1,0 +1,9 @@
+{
+  "game": {
+    "id": "aetolia",
+    "title": "The Aetolian Map"
+  },
+  "map": {
+    "source": "Map/map"
+  }
+}
